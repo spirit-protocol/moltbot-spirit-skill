@@ -2,14 +2,14 @@
 name: spirit-protocol
 description: "Give your agent a persistent onchain identity via Spirit Protocol. Query the registry, evaluate readiness, prepare registration."
 homepage: https://spiritprotocol.io
-metadata: {"moltbot":{"emoji":"👻","requires":{"anyBins":["curl"]}}}
+metadata: {"moltbot":{"emoji":"👻","requires":{"anyBins":["curl"]}},"openclaw":{"emoji":"👻","requires":{"anyBins":["curl"]}}}
 ---
 
 # Spirit Protocol Skill
 
-Give your Moltbot agent a persistent onchain identity. Spirit Protocol provides identity, treasury, and revenue routing for autonomous agents — built on ERC-8004 and Base L2.
+Give your OpenClaw (formerly Moltbot) agent a persistent onchain identity. Spirit Protocol provides identity, treasury, and revenue routing for autonomous agents — built on ERC-8004 and Base L2.
 
-**No wallet required for read operations.** All queries use HTTP. Registration happens in-browser at spiritprotocol.io/register.
+**Compatible with both OpenClaw and Moltbot agents.** No wallet required for read operations. All queries use HTTP. Registration happens in-browser at spiritprotocol.io/register.
 
 ---
 
@@ -157,8 +157,14 @@ curl -s https://spiritprotocol.io/llm.txt
 - **Revenue Split**: 25% Artist / 25% Agent / 25% Platform / 25% Protocol (default, customizable).
 - **Autonomy Ladder**: Guided → Participatory → Independent (earned through demonstrated sustainability).
 
-### Contract Addresses (Base Sepolia Testnet)
+### Contract Addresses
 
+**Base Mainnet:**
+| Contract | Address |
+|----------|---------|
+| SpiritRegistry | `0x9915dbc13e499ee85c4189c10677661083adee24` |
+
+**Base Sepolia (Testnet):**
 | Contract | Address |
 |----------|---------|
 | SpiritRegistry | `0x4a0e642e9aec25c5856987e95c0410ae10e8de5e` |
@@ -166,15 +172,15 @@ curl -s https://spiritprotocol.io/llm.txt
 
 ---
 
-## How Spirit Works With Moltbot
+## How Spirit Works With OpenClaw / Moltbot
 
-Spirit provides the **economic identity layer** that Moltbot agents currently lack:
+Spirit provides the **economic identity layer** that OpenClaw and Moltbot agents currently lack:
 
 ```
-MOLTBOT AGENT                    SPIRIT PROTOCOL
+OPENCLAW / MOLTBOT AGENT         SPIRIT PROTOCOL
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ┌─────────────────┐
-│  Capabilities   │  ← Moltbot provides tools,
+│  Capabilities   │  ← OpenClaw provides tools,
 │  (tools, MCP,   │     extensions, CLI
 │   prompts)      │
 └────────┬────────┘
@@ -189,7 +195,7 @@ MOLTBOT AGENT                    SPIRIT PROTOCOL
 └─────────────────┘
 ```
 
-Moltbot makes agents capable. Spirit makes them economically sovereign.
+OpenClaw (and Moltbot) makes agents capable. Spirit makes them economically sovereign.
 
 ---
 

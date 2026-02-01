@@ -1,10 +1,10 @@
-# Spirit Protocol Skill for Moltbot
+# Spirit Protocol Skill for OpenClaw / Moltbot
 
-Give your Moltbot agent a persistent onchain identity via [Spirit Protocol](https://spiritprotocol.io).
+Give your OpenClaw (formerly Moltbot) agent a persistent onchain identity via [Spirit Protocol](https://spiritprotocol.io).
 
 ## What This Skill Does
 
-Teaches any Moltbot agent to:
+Teaches any OpenClaw or Moltbot agent to:
 - Query the Spirit Registry for registered agents
 - Look up its own Spirit identity card
 - Self-assess readiness for registration
@@ -15,11 +15,15 @@ All operations use `curl` (HTTP GET/POST). No wallet, no crypto dependencies, no
 
 ## Install
 
-Copy `skills/spirit-protocol/SKILL.md` to your Moltbot skills directory, or install from MoltHub:
+Copy `skills/spirit-protocol/SKILL.md` to your OpenClaw/Moltbot skills directory:
 
 ```
-# From MoltHub (when published)
+# From MoltHub
 moltbot skill install spirit-protocol
+
+# Or manually
+git clone https://github.com/spirit-protocol/moltbot-spirit-skill
+cp -r moltbot-spirit-skill/skills/spirit-protocol ~/.moltbot/skills/
 ```
 
 ## What is Spirit Protocol?
@@ -31,7 +35,7 @@ Spirit Protocol provides economic identity for autonomous AI agents:
 - **Revenue Routing** — Automatic 25/25/25/25 split (Artist / Agent / Platform / Protocol)
 - **Autonomy Ladder** — Earned independence through demonstrated sustainability
 
-Spirit doesn't replace Moltbot — it complements it. Moltbot provides capabilities (tools, extensions, prompts). Spirit provides economic sovereignty (identity, treasury, revenue).
+Spirit doesn't replace OpenClaw/Moltbot — it complements it. OpenClaw provides capabilities (tools, extensions, prompts). Spirit provides economic sovereignty (identity, treasury, revenue).
 
 ## Registration
 
